@@ -1,0 +1,15 @@
+[
+  {
+    "id": "cloud-weight",
+    "category": "Amazing Facts",
+    "title": "How Much Water Is in a Cloud?",
+    "script": "Your complete reviewed narration goes here.",
+    "source": "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+    "hashtags": ["Science", "Weather"],
+    "publish_at": "2030-01-01T09:00:00+05:30",
+    "video_file": "/absolute/path/to/reviewed/final.mp4",
+    "duration_seconds": 28,
+    "made_for_kids": false,
+    "synthetic_media": true
+  }
+]

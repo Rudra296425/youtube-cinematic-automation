@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cloud-weight",
+    "category": "Amazing Facts",
+    "title": "How Much Water Is in a Cloud?",
+    "script": "A cloud looks light, but its water adds up. Tiny droplets hang suspended across a huge volume. A cubic kilometre can contain roughly half a gram per cubic metre. That adds up to half a million kilograms of water. Rising air helps keep those droplets aloft. The next cloud you see may be surprisingly heavy.",
+    "source": "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+    "hashtags": ["AmazingFacts", "Science", "Weather"],
+    "synthetic_media": true,
+    "publish_at": "2030-01-01T09:00:00+05:30",
+    "scenes": [
+      {"narration": "A cloud looks light, but its water adds up.", "file": "shot-1.png", "motion": "push", "atmosphere": "none"},
+      {"narration": "Tiny droplets hang suspended across a huge volume.", "file": "shot-2.png", "motion": "pan-right", "atmosphere": "none"},
+      {"narration": "A cubic kilometre can contain roughly half a gram per cubic metre.", "file": "shot-3.png", "motion": "pull", "atmosphere": "none"},
+      {"narration": "That adds up to half a million kilograms of water.", "file": "shot-4.png", "motion": "pan-left", "atmosphere": "none"},
+      {"narration": "Rising air helps keep those droplets aloft.", "file": "shot-5.png", "motion": "tilt-up", "atmosphere": "none"},
+      {"narration": "The next cloud you see may be surprisingly heavy.", "file": "shot-6.png", "motion": "tilt-down", "atmosphere": "none"}
+    ]
+  }
+]

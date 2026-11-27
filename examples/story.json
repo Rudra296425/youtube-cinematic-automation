@@ -1,0 +1,16 @@
+{
+  "title": "दो मित्रों की कहानी",
+  "english_title": "The Story of Two Friends",
+  "sources": ["https://bhagavata.org/canto10/chapter80.html"],
+  "visual_mode": "cinematic",
+  "intro_enabled": true,
+  "intro_title_image": "title.png",
+  "chapters": [
+    {
+      "label": "A story of friendship",
+      "image": "first.png",
+      "segments": [["मित्रता में सम्मान और विश्वास का विशेष महत्त्व है।", "Respect and trust are especially important in friendship."]],
+      "cinematic_shots": [[{"file": "first.png", "motion": "push", "atmosphere": "dust"}]]
+    }
+  ]
+}
