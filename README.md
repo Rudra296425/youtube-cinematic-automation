@@ -15,7 +15,7 @@ The included renderer animates original still illustrations; it is not a text-to
 
 ## Quick start (macOS)
 
-Prerequisites: Python 3.11+, Git, a Google account with a YouTube channel, and a Mac with sufficient free disk space. The renderer uses macOS Arial fonts and FFmpeg bundled through imageio-ffmpeg; other operating systems have not been tested.
+Prerequisites: Python 3.11+ or [uv](https://docs.astral.sh/uv/), Git, a Google account with a YouTube channel, and a Mac with sufficient free disk space. On a Mac with an older system Python, install uv or a recent Python (for example `brew install python@3.11`; then run `PYTHON_BIN=python3.11 bash setup.sh`). The renderer uses macOS Arial fonts and FFmpeg bundled through imageio-ffmpeg; other operating systems have not been tested.
 
 ```sh
 git clone https://github.com/Rudra296425/youtube-cinematic-automation.git
